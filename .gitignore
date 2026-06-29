@@ -1,0 +1,20 @@
+# build artifacts
+.narrate_build/
+*.m4b
+*.mp3
+*.wav
+wav/
+cover.png
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# the diagnostic profile is PRIVATE and must never ship
+profile.md
+private-profile.md
+profile/
+
+# os
+.DS_Store

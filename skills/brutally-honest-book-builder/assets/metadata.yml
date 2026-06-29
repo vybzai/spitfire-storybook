@@ -1,0 +1,31 @@
+---
+# Pandoc metadata template for the compiled book.
+# Replace the title/author/date below, or leave them — the skill fills these in.
+title: "Your Personalized Book"
+subtitle: "Built from your own data"
+author: "You"
+date: "2026"
+lang: en
+toc: true
+toc-depth: 2
+numbersections: true
+documentclass: book
+classoption:
+  - oneside
+  - 11pt
+geometry:
+  - paperwidth=6in
+  - paperheight=9in
+  - top=0.8in
+  - bottom=0.8in
+  - inner=0.75in
+  - outer=0.65in
+fontsize: 11pt
+linestretch: 1.15
+colorlinks: true
+linkcolor: "RoyalBlue"
+urlcolor: "RoyalBlue"
+mainfont: "DejaVu Serif"
+sansfont: "DejaVu Sans"
+monofont: "DejaVu Sans Mono"
+---
